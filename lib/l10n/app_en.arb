@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appTitle": "Basketball Scoreboard",
+  "team1": "Team 1",
+  "team2": "Team 2",
+  "freeThrow": "Free Throw",
+  "twoPoints": "2 Points",
+  "threePoints": "3 Points",
+  "undoLastPlay": "Undo Last Play",
+  "scoreOf": "{team}: {points}",
+  "@scoreOf": {
+    "placeholders": {
+      "team": { "type": "String" },
+      "points": { "type": "int" }
+    }
+  }
+}
